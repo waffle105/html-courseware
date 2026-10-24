@@ -1,0 +1,4 @@
+interface:
+  display_name: "互动HTML课件"
+  short_description: "将教学教案制作成可离线投屏、带课堂互动和讲师提示的动态HTML课件"
+  default_prompt: "请使用 $html-courseware，根据这份教案制作互动HTML课件，封面和封底标注一宏老师。"
