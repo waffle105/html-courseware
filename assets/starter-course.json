@@ -1,0 +1,11 @@
+{
+ "title":"把流程讲清楚","subtitle":"互动教学组件示例","instructor":"一宏老师",
+ "slides":[
+  {"type":"cover","title":"把流程\n讲清楚","subtitle":"先看目标，再逐步演示","notes":"这是模板功能示例，实际制作时替换。"},
+  {"type":"chapter","title":"从任务到行动","subtitle":"用清楚的流程帮助学员跟上。"},
+  {"type":"flow","title":"三步完成一次演示","steps":[{"label":"看目标","detail":"先展示要完成什么，以及判断完成的标准。"},{"label":"看操作","detail":"点击步骤，一次解释一个动作。"},{"label":"看结果","detail":"回到目标，检查产物并指出下次如何改进。"}],"notes":"点击步骤说明，避免同时讲多个新概念。"},
+  {"type":"compare","title":"让要求变得具体","before":"请把这个任务做好。","after":"先列出三个步骤，再按检查清单完成一次演示。","explanation":"明确动作与完成标准，让学员知道如何开始。"},
+  {"type":"chart","title":"哪组练习完成比例更高？","metricLabel":"完成比例","definition":"完成次数 ÷ 尝试次数；同一轮练习","simulated":true,"rows":[{"label":"A","numerator":20,"denominator":100},{"label":"B","numerator":35,"denominator":100}]},
+  {"type":"closing","title":"谢谢","subtitle":"把下一次课堂，变成一次清楚的演示。"}
+ ]
+}
