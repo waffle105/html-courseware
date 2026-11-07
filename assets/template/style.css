@@ -41,3 +41,14 @@
 @media(max-width:760px){.hero{grid-template-columns:1fr .72fr}.hero h1{font-size:clamp(30px,5.9vw,45px)}.hero-copy{padding:25px 20px}.hero .instructor{font-size:16px!important}.ending .instructor{font-size:20px!important}.plain-points article{gap:16px;padding:16px 0}.plain-points article>span{font-size:26px}.plain-points p{font-size:12px}.quiz .reveal-answer{font-size:12px}.flow-line{grid-template-columns:repeat(3,1fr)!important}.flow-step strong{min-height:0}.flow-wrap{justify-content:flex-start}.flow-detail{flex-shrink:0}.course-image{width:100%;height:100%}.hero.text-cover h1{font-size:42px}.ending h1{font-size:clamp(40px,11vw,80px);overflow-wrap:anywhere}}
 @media(max-height:550px){.hero .instructor{font-size:16px!important;margin:8px 0!important}.hero h1{font-size:36px;margin:10px 0}.hero .hero-sub{margin-bottom:10px}.ending h1{font-size:50px;margin:10px 0}.ending .instructor{margin:10px 0!important}.ending .actions{margin-top:15px}}
 .rail{overflow-x:hidden}
+
+/* 16:10 投屏采用响应式视口，不裁成固定 16:9；长内容可滚动。 */
+@media screen{
+  .app{min-height:0}
+  .chapter-slide,.ending{overflow:auto}
+  .chapter-slide h1,.ending h1,.slide-heading h1{overflow-wrap:anywhere}
+}
+@media (min-aspect-ratio:3/2) and (max-aspect-ratio:17/10) and (min-width:761px){
+  .slide{padding-left:clamp(30px,3.8vw,70px);padding-right:clamp(30px,3.8vw,70px)}
+  .notes{max-width:min(360px,40vw)}
+}
